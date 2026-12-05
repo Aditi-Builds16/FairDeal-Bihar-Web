@@ -1,0 +1,6 @@
+{
+  "name": "FairDeal Bihar",
+  "description": "बिहार के किसानों के लिए फसल बेचने से पहले खरीदारों के भाव, ढुलाई और कमीशन की तुलना करें और अपना शुद्ध मुनाफा जानें।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
